@@ -1,0 +1,11 @@
+user question -> chatprompttemlate -> chatopenai -> with_structured_output(answer, confidence, sources) -> QAResponse
+
+Smart Q&A Bot - A production ready Q&A Bot
+
+Features:
+1) Take any question ( Natural Language Input)
+2) Error Handling -> Graceful failure recovery
+3) Structured Response ( Answer + Confidence score)
+4) Langsmit Logging -> optional monitoring
+
+{"answer": "", "confidence": 0.95, "sources":[...]}
