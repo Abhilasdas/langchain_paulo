@@ -1,0 +1,19 @@
+# Environments
+.env
+.env.local
+.env.*
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Node/JavaScript dependencies
+node_modules/
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
